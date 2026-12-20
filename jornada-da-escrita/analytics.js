@@ -1,0 +1,1 @@
+try{(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=true;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];if(y&&y.parentNode){y.parentNode.insertBefore(t,y)}else{l.head.appendChild(t)}})(window,document,"clarity","script","zpf8lcfmnc")}catch(e){}
